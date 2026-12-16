@@ -1,0 +1,4 @@
+*.webp -delta
+*.woff2 -delta
+*.jpg -delta
+*.png -delta
